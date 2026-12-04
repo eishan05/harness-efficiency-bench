@@ -218,6 +218,12 @@ def new_harnesses() -> list[dict]:
             passthrough=["DSH_BENCH_PROFILE"], home_tmpfs="size=1g"))
         manifest["env"] = {"DSH_BENCH_PROFILE": profile}
         manifests.append(manifest)
+    # Freehand (microsoft/FreeHand): minimal runtime prompt (~200 words), one bash tool,
+    # model-editable transcript. Talks OpenAI-compatible Chat Completions via BENCH_BASE_URL.
+    v = dockerfile_version("freehand")
+    manifests.append(agent_cli("freehand-go", docker_config(
+        "freehand", v, "/freehand-home", version_command=["freehand", "--version"], parser="none",
+        prx=proxy("openai", ["BENCH_BASE_URL"], agent=f"freehand/{v}"))))
     return manifests
 
 

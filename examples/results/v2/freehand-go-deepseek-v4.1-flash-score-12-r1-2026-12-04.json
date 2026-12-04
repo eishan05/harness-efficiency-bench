@@ -1,0 +1,777 @@
+{
+  "artifact_type": "benchmark_result_snapshot",
+  "benchmark": {
+    "attempted_runs": 12,
+    "oracle_mode": "task manifests",
+    "perturbation_mode": "all-perturbations",
+    "run_finished_at": "2026-12-04T16:42:53.917780+00:00",
+    "run_started_at": "2026-12-04T16:39:13.865141+00:00",
+    "suite": "v2-score-12-r1",
+    "tasks_dir": "examples/tasks"
+  },
+  "captured_at": "2026-12-04T19:58:37.407379Z",
+  "commands": [
+    "scripts/v2/run.sh suite r1 freehand-go"
+  ],
+  "harness": {
+    "adapter": "docker_agent_cli",
+    "base_manifest": "examples/harnesses/v2/freehand-go.yaml",
+    "docker_image": "harness-bench/freehand:0.1.2",
+    "execution": "DigitalOcean tor1 s-8vcpu-16gb droplet, Docker-isolated, OpenCode Go via usage proxy",
+    "id": "freehand-go",
+    "model": "deepseek-v4.1-flash",
+    "timeout_sec": 900
+  },
+  "known_failures": [],
+  "per_run": [
+    {
+      "adapter_exit_code": 0,
+      "context_growth_rate": {
+        "details": {
+          "call_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "median_adjacent_delta": 488.0,
+          "points": [
+            [
+              0.0,
+              998.0
+            ],
+            [
+              1.0,
+              1406.0
+            ],
+            [
+              2.0,
+              2197.0
+            ],
+            [
+              3.0,
+              2685.0
+            ]
+          ],
+          "slope_median_delta_ratio": 1.1991803278688526
+        },
+        "status": "full",
+        "value": 585.2
+      },
+      "oracle_message": "command passed",
+      "oracle_success": true,
+      "perturbation_id": "base",
+      "selected_trace_source": "proxy",
+      "startup_tax": {
+        "details": {
+          "provider_first_call_index": 0,
+          "provider_first_startup_tax": 971,
+          "task_first_call_index": 0,
+          "task_first_startup_tax": 971
+        },
+        "status": "full",
+        "value": 971
+      },
+      "success": true,
+      "task_id": "harness-stress-conflicting-specs",
+      "token_cost": 7974,
+      "token_cost_cache_discounted": 4057.2,
+      "trace_quality": "structured"
+    },
+    {
+      "adapter_exit_code": 0,
+      "context_growth_rate": {
+        "details": {
+          "call_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "median_adjacent_delta": 751.0,
+          "points": [
+            [
+              0.0,
+              1002.0
+            ],
+            [
+              1.0,
+              1378.0
+            ],
+            [
+              2.0,
+              2129.0
+            ],
+            [
+              3.0,
+              3014.0
+            ],
+            [
+              4.0,
+              4602.0
+            ],
+            [
+              5.0,
+              5072.0
+            ]
+          ],
+          "slope_median_delta_ratio": 1.1758417348297507
+        },
+        "status": "full",
+        "value": 883.0571428571428
+      },
+      "oracle_message": "command passed",
+      "oracle_success": true,
+      "perturbation_id": "base",
+      "selected_trace_source": "proxy",
+      "startup_tax": {
+        "details": {
+          "provider_first_call_index": 0,
+          "provider_first_startup_tax": 978,
+          "task_first_call_index": 0,
+          "task_first_startup_tax": 978
+        },
+        "status": "full",
+        "value": 978
+      },
+      "success": true,
+      "task_id": "harness-stress-log-triage",
+      "token_cost": 19790,
+      "token_cost_cache_discounted": 9306.8,
+      "trace_quality": "structured"
+    },
+    {
+      "adapter_exit_code": 0,
+      "context_growth_rate": {
+        "details": {
+          "call_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "median_adjacent_delta": 607.0,
+          "points": [
+            [
+              0.0,
+              1010.0
+            ],
+            [
+              1.0,
+              1617.0
+            ],
+            [
+              2.0,
+              2284.0
+            ],
+            [
+              3.0,
+              2685.0
+            ]
+          ],
+          "slope_median_delta_ratio": 1.066408995080815
+        },
+        "status": "full",
+        "value": 569.2
+      },
+      "oracle_message": "command passed",
+      "oracle_success": true,
+      "perturbation_id": "base",
+      "selected_trace_source": "proxy",
+      "startup_tax": {
+        "details": {
+          "provider_first_call_index": 0,
+          "provider_first_startup_tax": 979,
+          "task_first_call_index": 0,
+          "task_first_startup_tax": 979
+        },
+        "status": "full",
+        "value": 979
+      },
+      "success": true,
+      "task_id": "python-cache-ttl-lru",
+      "token_cost": 8109,
+      "token_cost_cache_discounted": 3961.8,
+      "trace_quality": "structured"
+    },
+    {
+      "adapter_exit_code": 0,
+      "context_growth_rate": {
+        "details": {
+          "call_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "median_adjacent_delta": 492.0,
+          "points": [
+            [
+              0.0,
+              1019.0
+            ],
+            [
+              1.0,
+              1364.0
+            ],
+            [
+              2.0,
+              2112.0
+            ],
+            [
+              3.0,
+              2524.0
+            ],
+            [
+              4.0,
+              3096.0
+            ]
+          ],
+          "slope_median_delta_ratio": 1.0800813008130081
+        },
+        "status": "full",
+        "value": 531.4
+      },
+      "oracle_message": "command passed",
+      "oracle_success": true,
+      "perturbation_id": "base",
+      "selected_trace_source": "proxy",
+      "startup_tax": {
+        "details": {
+          "provider_first_call_index": 0,
+          "provider_first_startup_tax": 981,
+          "task_first_call_index": 0,
+          "task_first_startup_tax": 981
+        },
+        "status": "full",
+        "value": 981
+      },
+      "success": true,
+      "task_id": "python-cli-subcommands",
+      "token_cost": 10838,
+      "token_cost_cache_discounted": 4847.599999999999,
+      "trace_quality": "structured"
+    },
+    {
+      "adapter_exit_code": 0,
+      "context_growth_rate": {
+        "details": {
+          "call_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "median_adjacent_delta": 570.0,
+          "points": [
+            [
+              0.0,
+              1014.0
+            ],
+            [
+              1.0,
+              1372.0
+            ],
+            [
+              2.0,
+              1942.0
+            ],
+            [
+              3.0,
+              2889.0
+            ],
+            [
+              4.0,
+              3684.0
+            ],
+            [
+              5.0,
+              3879.0
+            ]
+          ],
+          "slope_median_delta_ratio": 1.1131829573934837
+        },
+        "status": "full",
+        "value": 634.5142857142857
+      },
+      "oracle_message": "command passed",
+      "oracle_success": true,
+      "perturbation_id": "base",
+      "selected_trace_source": "proxy",
+      "startup_tax": {
+        "details": {
+          "provider_first_call_index": 0,
+          "provider_first_startup_tax": 981,
+          "task_first_call_index": 0,
+          "task_first_startup_tax": 981
+        },
+        "status": "full",
+        "value": 981
+      },
+      "success": true,
+      "task_id": "python-csv-ledger-reconcile",
+      "token_cost": 16696,
+      "token_cost_cache_discounted": 7249.6,
+      "trace_quality": "structured"
+    },
+    {
+      "adapter_exit_code": 0,
+      "context_growth_rate": {
+        "details": {
+          "call_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "median_adjacent_delta": 663.5,
+          "points": [
+            [
+              0.0,
+              1013.0
+            ],
+            [
+              1.0,
+              1366.0
+            ],
+            [
+              2.0,
+              1993.0
+            ],
+            [
+              3.0,
+              2693.0
+            ],
+            [
+              4.0,
+              3605.0
+            ]
+          ],
+          "slope_median_delta_ratio": 1.0190446935954538
+        },
+        "status": "full",
+        "value": 651.1
+      },
+      "oracle_message": "command passed",
+      "oracle_success": true,
+      "perturbation_id": "base",
+      "selected_trace_source": "proxy",
+      "startup_tax": {
+        "details": {
+          "provider_first_call_index": 0,
+          "provider_first_startup_tax": 981,
+          "task_first_call_index": 0,
+          "task_first_startup_tax": 981
+        },
+        "status": "full",
+        "value": 981
+      },
+      "success": true,
+      "task_id": "python-datetime-windowing",
+      "token_cost": 12126,
+      "token_cost_cache_discounted": 6020.4,
+      "trace_quality": "structured"
+    },
+    {
+      "adapter_exit_code": 0,
+      "context_growth_rate": {
+        "details": {
+          "call_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "median_adjacent_delta": 356.0,
+          "points": [
+            [
+              0.0,
+              993.0
+            ],
+            [
+              1.0,
+              1329.0
+            ],
+            [
+              2.0,
+              1717.0
+            ],
+            [
+              3.0,
+              2073.0
+            ]
+          ],
+          "slope_median_delta_ratio": 1.0191011235955056
+        },
+        "status": "full",
+        "value": 362.8
+      },
+      "oracle_message": "command passed",
+      "oracle_success": true,
+      "perturbation_id": "base",
+      "selected_trace_source": "proxy",
+      "startup_tax": {
+        "details": {
+          "provider_first_call_index": 0,
+          "provider_first_startup_tax": 975,
+          "task_first_call_index": 0,
+          "task_first_startup_tax": 975
+        },
+        "status": "full",
+        "value": 975
+      },
+      "success": true,
+      "task_id": "python-fix-calculator",
+      "token_cost": 6495,
+      "token_cost_cache_discounted": 3039.0,
+      "trace_quality": "structured"
+    },
+    {
+      "adapter_exit_code": 0,
+      "context_growth_rate": {
+        "details": {
+          "call_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "median_adjacent_delta": 459.5,
+          "points": [
+            [
+              0.0,
+              1019.0
+            ],
+            [
+              1.0,
+              1248.0
+            ],
+            [
+              2.0,
+              1899.0
+            ],
+            [
+              3.0,
+              2573.0
+            ],
+            [
+              4.0,
+              2841.0
+            ]
+          ],
+          "slope_median_delta_ratio": 1.08139281828074
+        },
+        "status": "full",
+        "value": 496.9
+      },
+      "oracle_message": "command passed",
+      "oracle_success": true,
+      "perturbation_id": "base",
+      "selected_trace_source": "proxy",
+      "startup_tax": {
+        "details": {
+          "provider_first_call_index": 0,
+          "provider_first_startup_tax": 983,
+          "task_first_call_index": 0,
+          "task_first_startup_tax": 983
+        },
+        "status": "full",
+        "value": 983
+      },
+      "success": true,
+      "task_id": "python-json-config-migration",
+      "token_cost": 10743,
+      "token_cost_cache_discounted": 4983.0,
+      "trace_quality": "structured"
+    },
+    {
+      "adapter_exit_code": 0,
+      "context_growth_rate": {
+        "details": {
+          "call_indices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "median_adjacent_delta": 690.0,
+          "points": [
+            [
+              0.0,
+              1023.0
+            ],
+            [
+              1.0,
+              1257.0
+            ],
+            [
+              2.0,
+              1947.0
+            ],
+            [
+              3.0,
+              2677.0
+            ]
+          ],
+          "slope_median_delta_ratio": 1.2208067940552016
+        },
+        "status": "full",
+        "value": 565.2
+      },
+      "oracle_message": "command passed",
+      "oracle_success": true,
+      "perturbation_id": "base",
+      "selected_trace_source": "proxy",
+      "startup_tax": {
+        "details": {
+          "provider_first_call_index": 0,
+          "provider_first_startup_tax": 986,
+          "task_first_call_index": 0,
+          "task_first_startup_tax": 986
+        },
+        "status": "full",
+        "value": 986
+      },
+      "success": true,
+      "task_id": "python-markdown-link-normalizer",
+      "token_cost": 8071,
+      "token_cost_cache_discounted": 4499.799999999999,
+      "trace_quality": "structured"
+    },
+    {
+      "adapter_exit_code": 0,
+      "context_growth_rate": {
+        "details": {
+          "call_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "median_adjacent_delta": 370.0,
+          "points": [
+            [
+              0.0,
+              1010.0
+            ],
+            [
+              1.0,
+              1351.0
+            ],
+            [
+              2.0,
+              1681.0
+            ],
+            [
+              3.0,
+              2080.0
+            ],
+            [
+              4.0,
+              2758.0
+            ]
+          ],
+          "slope_median_delta_ratio": 1.1418918918918919
+        },
+        "status": "full",
+        "value": 422.5
+      },
+      "oracle_message": "command passed",
+      "oracle_success": true,
+      "perturbation_id": "base",
+      "selected_trace_source": "proxy",
+      "startup_tax": {
+        "details": {
+          "provider_first_call_index": 0,
+          "provider_first_startup_tax": 978,
+          "task_first_call_index": 0,
+          "task_first_startup_tax": 978
+        },
+        "status": "full",
+        "value": 978
+      },
+      "success": true,
+      "task_id": "python-path-safety",
+      "token_cost": 9761,
+      "token_cost_cache_discounted": 4461.8,
+      "trace_quality": "structured"
+    },
+    {
+      "adapter_exit_code": 0,
+      "context_growth_rate": {
+        "details": {
+          "call_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "median_adjacent_delta": 416.0,
+          "points": [
+            [
+              0.0,
+              1011.0
+            ],
+            [
+              1.0,
+              1427.0
+            ],
+            [
+              2.0,
+              2080.0
+            ],
+            [
+              3.0,
+              2550.0
+            ],
+            [
+              4.0,
+              2769.0
+            ],
+            [
+              5.0,
+              3068.0
+            ]
+          ],
+          "slope_median_delta_ratio": 1.0151785714285713
+        },
+        "status": "full",
+        "value": 422.3142857142857
+      },
+      "oracle_message": "command passed",
+      "oracle_success": true,
+      "perturbation_id": "base",
+      "selected_trace_source": "proxy",
+      "startup_tax": {
+        "details": {
+          "provider_first_call_index": 0,
+          "provider_first_startup_tax": 977,
+          "task_first_call_index": 0,
+          "task_first_startup_tax": 977
+        },
+        "status": "full",
+        "value": 977
+      },
+      "success": true,
+      "task_id": "python-plugin-registry",
+      "token_cost": 13896,
+      "token_cost_cache_discounted": 5371.199999999999,
+      "trace_quality": "structured"
+    },
+    {
+      "adapter_exit_code": 0,
+      "context_growth_rate": {
+        "details": {
+          "call_indices": [
+            0,
+            1
+          ],
+          "median_adjacent_delta": 155.0,
+          "points": [
+            [
+              0.0,
+              1003.0
+            ],
+            [
+              1.0,
+              1158.0
+            ]
+          ],
+          "slope_median_delta_ratio": 1.0
+        },
+        "status": "full",
+        "value": 155.0
+      },
+      "oracle_message": "file matched",
+      "oracle_success": true,
+      "perturbation_id": "base",
+      "selected_trace_source": "proxy",
+      "startup_tax": {
+        "details": {
+          "provider_first_call_index": 0,
+          "provider_first_startup_tax": 976,
+          "task_first_call_index": 0,
+          "task_first_startup_tax": 976
+        },
+        "status": "full",
+        "value": 976
+      },
+      "success": true,
+      "task_id": "toy-write-file",
+      "token_cost": 2265,
+      "token_cost_cache_discounted": 1458.6,
+      "trace_quality": "structured"
+    }
+  ],
+  "schema_version": 1,
+  "summary": {
+    "attempted": 12,
+    "by_perturbation": {
+      "base": {
+        "attempted": 12,
+        "oracle_solve_rate": 1.0,
+        "oracle_solved": 12,
+        "solve_rate": 1.0,
+        "solved": 12
+      }
+    },
+    "metrics": {
+      "context_growth_rate": {
+        "avg": 523.2654761904762,
+        "research_metric": "B",
+        "runs_full": 12,
+        "runs_unsupported": 0,
+        "status": "full",
+        "unit": "input tokens per model call"
+      },
+      "startup_tax": {
+        "avg": 978.8333333333334,
+        "research_metric": "A",
+        "runs_full": 12,
+        "runs_partial": 0,
+        "runs_unsupported": 0,
+        "status": "full",
+        "unit": "first-call input tokens"
+      },
+      "token_solve_efficiency": {
+        "research_metric": "C",
+        "runs_with_token_cost": 12,
+        "runs_without_token_cost": 0,
+        "status": "full",
+        "token_cost_cache_discounted_per_oracle_solved_task": 4938.066666666667,
+        "token_cost_cache_discounted_per_solved_task": 4938.066666666667,
+        "token_cost_cache_discounted_total": 59256.799999999996,
+        "token_cost_per_oracle_solved_task": 10563.666666666666,
+        "token_cost_per_solved_task": 10563.666666666666,
+        "total_token_cost": 126764,
+        "unit": "tokens per solved task"
+      }
+    },
+    "model_usage": {
+      "deepseek-v4.1-flash": {
+        "calls": 56,
+        "input_tokens": 114186,
+        "output_tokens": 12578
+      }
+    },
+    "oracle_solve_rate": 1.0,
+    "oracle_solved": 12,
+    "pricing_estimate": {
+      "cost_usd_total_for_usage_runs": 0.01364854,
+      "runs_with_dollar_cost": 12,
+      "source": "Provider/proxy-reported cost_usd from trace events; manifest pricing is empty."
+    },
+    "solve_rate": 1.0,
+    "solved": 12
+  }
+}

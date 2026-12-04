@@ -1,0 +1,24 @@
+#!/bin/sh
+# Freehand (https://github.com/microsoft/FreeHand) headless:
+# `freehand -p - --json` talking OpenAI-compatible Chat Completions to BENCH_BASE_URL
+# (Freehand's own DeepSeek preset uses `openai-chat`, and its Chat provider sends
+# `reasoning_content` back across tool turns for deepseek-v4* models).
+# Everything else is Freehand's shipped default (prompt.md, one bash tool, per-turn
+# status line, auto-compaction off). Freehand has no sandbox; the container is it.
+set -eu
+
+prompt_file="${1:-/workspace/.benchmark_prompt.txt}"
+: "${BENCH_MODEL:?BENCH_MODEL is required}"
+: "${BENCH_BASE_URL:?BENCH_BASE_URL is required}"
+: "${BENCH_API_KEY:?BENCH_API_KEY is required}"
+
+export FREEHAND_HOME="${FREEHAND_HOME:-$HOME/.freehand}"
+mkdir -p "$FREEHAND_HOME"
+
+exec freehand \
+  --provider openai-chat \
+  --api-base "$BENCH_BASE_URL" \
+  --api-key-env BENCH_API_KEY \
+  --model "$BENCH_MODEL" \
+  --json \
+  -p - < "$prompt_file"
